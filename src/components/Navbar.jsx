@@ -78,7 +78,7 @@ const Navbar = ({ isMenuOpen, toggleMenu, setMenuOpen }) => {
 
   return (
     <div>
-      <div className="hidden lg:block px-4 md:px-30 py-2 w-screen bg-gradient-to-r from-blue-950 to-neutral-900">
+      <div className="hidden lg:block px-4 md:px-30 py-2 w-full bg-gradient-to-r from-blue-950 to-neutral-900">
         <ul className="flex justify-between text-white text-md font-semibold" ref={desktopNavRef}>
           {menuItems.map((item) => (
             <li
@@ -103,7 +103,7 @@ const Navbar = ({ isMenuOpen, toggleMenu, setMenuOpen }) => {
         >
           <div
             ref={mobileMenuContentRef}
-            className="absolute top-0 right-0 w-80 h-full bg-white"
+            className="absolute top-0 right-0 w-80 max-w-full h-full bg-white"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex justify-end p-4 border-b">

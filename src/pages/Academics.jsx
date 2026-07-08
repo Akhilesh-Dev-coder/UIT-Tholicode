@@ -8,6 +8,7 @@ import AcademicSection from "../components/AcademicSection";
 import Footer from "../components/Footer";
 import ChatBot from "../components/ChatBot";
 import { FaWhatsapp } from "react-icons/fa";
+import SEO from "../components/SEO";
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Academics() {
@@ -32,8 +33,8 @@ export default function Academics() {
 
       tl.fromTo(
         titleRef.current,
-        { opacity: 0, y: 60 },
-        { opacity: 1, y: 0, duration: 1, ease: "power3.out" }
+        { opacity: 0, y: -30 },
+        { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }
       ).fromTo(
         contentRef.current,
         { opacity: 0, y: 40 },
@@ -46,7 +47,12 @@ export default function Academics() {
   }, []);
 
   return (
-    <div>
+    <div className="relative">
+      <SEO 
+        title="Academics & Courses"
+        description="Explore the academic courses at UIT Tholicode. We offer B.Sc. Computer Science (AI & ML) and B.Com. Finance four-year undergraduate programmes (FYUGP) aligned with NEP 2020." 
+        keywords="UIT Tholicode Courses, B.Sc Computer Science Nedumangad, B.Com Finance Tholicode, FYUGP Kerala University, NEP 2020 admission" 
+      />
       <div className="overflow-x-hidden">
         <Header isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} />
         <Navbar isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} setMenuOpen={setMenuOpen} />

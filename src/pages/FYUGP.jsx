@@ -7,14 +7,19 @@ import { FaWhatsapp } from "react-icons/fa";
 import ChatBot from "../components/ChatBot";
 import Footer from "../components/Footer";
 import CareerContent from "../components/CareerContent";
+import SEO from "../components/SEO";
 gsap.registerPlugin(ScrollTrigger);
 
 export default function FYUGP() {
   const [isMenuOpen, setMenuOpen] = useState(false);
-  
 
   return (
-    <div>
+    <div className="relative">
+      <SEO 
+        title="FYUGP Four Year Degree"
+        description="Learn about the Four Year Undergraduate Programme (FYUGP) at UIT Tholicode under NEP 2020. Understand exit options, major/minor subjects, Honours pathways, and PG fast-track opportunities." 
+        keywords="FYUGP Tholicode, NEP 2020 Kerala University, Four Year Degree Kerala, Major Minor options college" 
+      />
       <div className="overflow-x-hidden">
         <Header isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} />
         <Navbar isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} setMenuOpen={setMenuOpen} />
@@ -167,7 +172,7 @@ export default function FYUGP() {
                     <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">
                       Internships
                     </h2>
-                    <p className="text-gray-700">Summer internships are also provided to enhance opportunities in both academic and professional domains.Students have the option to pursue an Honours Degree or engage in research studies (including project) during the fourth year. Additionally, a six-month long internship is available, which significantly enhances the likelihood of securing a suitable job.</p>
+                    <p className="text-gray-700">Summer internships are also provided to enhance opportunities in both academic and professional domains. Students have the option to pursue an Honours Degree or engage in research studies (including project) during the fourth year. Additionally, a six-month long internship is available, which significantly enhances the likelihood of securing a suitable job.</p>
                   </div>
                 </div>
 

@@ -7,6 +7,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ChatBot from "../components/ChatBot";
 import { FaWhatsapp } from 'react-icons/fa'
+import SEO from "../components/SEO";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -45,7 +46,12 @@ export default function AboutUs() {
   const setRefs = (el, i) => (sectionsRef.current[i] = el);
 
   return (
-    <div className="">
+    <div className="relative">
+      <SEO 
+        title="About Us"
+        description="Learn more about UIT Tholicode, Nedumangad Regional Centre. Founded in 2017 under the University of Kerala, we offer quality education in a nature-friendly environment." 
+        keywords="About UIT Tholicode, UIT Tholicode History, UIT Tholicode Nedumangad, University of Kerala Regional Centre" 
+      />
       <div className="overflow-x-hidden">
         <Header isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} />
         <Navbar isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} setMenuOpen={setMenuOpen} />
@@ -72,27 +78,16 @@ export default function AboutUs() {
             <h2 className="text-3xl font-bold text-blue-900 mb-4">Who We Are</h2>
             <p className="text-gray-700 text-lg text-justify leading-relaxed">
               Located in the serene village of Tholicode (Pulimoodu) in Tholicode
-              in
-              a peaceful and nature
-              education
-              quality
-              is acenter of excellence dedicated to providing
-              campus offers students a
-              town, our
-              rich environment. Just 13 kilometers from Nedumangad
-              growth.
-              calm and inspiring atmosphere for academic and personal
-              goveraed by the Üniversity of Kerala
-              Our college is one of the 30 iearning centers
-              promote technology-focused
-              (UOK), which established these institutions 25 years ago to
-              programs such as
-              education in rural areas. These centers offer specialized undergraduate Commerce with
-              and B.Com.
-              BBA, B.Sc. Computer Science, B.Sc. Electronics, BCA,
-              access to modern
-              Computer Applications, ensuring that students from remote
-              locations have
+              Panchayath, our campus offers students a peaceful and nature-rich
+              environment. Just 13 kilometers from Nedumangad town, our college
+              is a center of excellence dedicated to providing quality education
+              in a calm and inspiring atmosphere for academic and personal growth.
+              Our college is one of the 30 learning centers governed by the University
+              of Kerala (UOK), which established these institutions 25 years ago to
+              promote technology-focused education in rural areas. These centers offer
+              specialized undergraduate programs such as BBA, B.Sc. Computer Science,
+              B.Sc. Electronics, BCA, and B.Com. Commerce with Computer Applications,
+              ensuring that students from remote locations have access to modern
               education and career opportunities.
             </p>
           </div>
@@ -184,13 +179,13 @@ export default function AboutUs() {
                 </li>
                 <li>
                   To equip students with practical skills in programming, software development,
-                  and AIapplications.
+                  and AI applications.
                 </li>
                 <li>
                   To promote research, innovation, and industry collaborations.
                 </li>
                 <li>
-                  Toprepare students for successfulcareers in IT,entrepreneurship, and higher
+                  To prepare students for successful careers in IT, entrepreneurship, and higher
                   education.
                 </li>
               </ul>
@@ -224,28 +219,21 @@ export default function AboutUs() {
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <h3 className="text-2xl font-semibold text-blue-800 mb-4">B.Com with Computer Applications</h3>
+              <h3 className="text-2xl font-semibold text-blue-800 mb-4">B.Com. Finance (with Minor in Computer Science)</h3>
               <p className="text-gray-700 leading-relaxed">
-                The B.Com. Finance with Minor in
-                Science program is designed to provide
-                students with a strong foundation in Computer
-                financial
-                management,
-                accounting, and businesSs
-                operations, along with essential computer science
-                skills. This unique combination prepares
-                students for careers in finance, banking,
-                fintech, and data-driven business
-                management
+                The B.Com. Finance with Minor in Computer Science program is designed to provide
+                students with a strong foundation in financial management, accounting, and business
+                operations, along with essential computer science skills. This unique combination prepares
+                students for careers in finance, banking, fintech, and data-driven business management.
               </p>
               <div className="mt-6">
                 <h4 className="text-lg font-semibold text-blue-700 mb-3">Course Highlights</h4>
                 <ul className="space-y-3 list-disc list-inside text-gray-700">
-                  <li>Core subjects in Accounting,Financial Management,Investment Analysis,and Taxation.</li>
-                  <li>Minor in Computer Science,covering Programming,Data Analytics and Financial Technology(FinTech)</li>
-                  <li>Hands-on training in business analytics,digital bnking and accounting software</li>
-                  <li>Practical exposure through internships,case studies and financial modeling</li>
-                  <li>Industry-relevant skills in data-driven decision-making and business automation</li>
+                  <li>Core subjects in Accounting, Financial Management, Investment Analysis, and Taxation.</li>
+                  <li>Minor in Computer Science, covering Programming, Data Analytics, and Financial Technology (FinTech).</li>
+                  <li>Hands-on training in business analytics, digital banking, and accounting software.</li>
+                  <li>Practical exposure through internships, case studies, and financial modeling.</li>
+                  <li>Industry-relevant skills in data-driven decision-making and business automation.</li>
                 </ul>
               </div>
             </div>
@@ -258,7 +246,7 @@ export default function AboutUs() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-blue-900 text-center mb-10">Campus Life</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            {["ceremony","awards","notClear","ok","Recieve","selfie","sports","white","Red"].map((img, i) => (
+            {["ceremony","awards","gallery_campus","gallery_ok","Recieve","selfie","sports","white","Red"].map((img, i) => (
               <img
                 key={i}
                 src={`/Gallery/${img}.jpg`}

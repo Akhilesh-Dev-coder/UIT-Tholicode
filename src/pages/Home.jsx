@@ -10,6 +10,7 @@ import Footer from '../components/Footer'
 import Courses from '../components/Courses'
 import FacultyIntro from '../components/FacultyIntro'
 import AdModal from '../components/AdModal'
+import SEO from '../components/SEO'
 
 export default function Home() {
   const { page, setPage } = usePage();
@@ -21,18 +22,28 @@ export default function Home() {
   }
 
   useEffect(() => {
-    setShowAdModal(true);
+    // Wait 3 seconds for website entry animations to complete before showing the ad modal
+    const timeout = setTimeout(() => {
+      setShowAdModal(true);
+    }, 3000);
 
     // Show every 10 minutes
     const interval = setInterval(() => {
       setShowAdModal(true);
     }, 10 * 60 * 1000); // 10 minutes
 
-    return () => clearInterval(interval);
+    return () => {
+      clearTimeout(timeout);
+      clearInterval(interval);
+    };
   }, []);
 
   return (
     <div className="relative">
+      <SEO 
+        description="University Institute of Technology (UIT) Tholicode, Nedumangad Regional Centre. Admissions are open for B.Sc. Computer Science (AI & ML) and B.Com. Finance four-year undergraduate programmes (FYUGP) under Kerala University." 
+        keywords="UIT Tholicode, UIT College, Nedumangad UIT, Kerala University UIT, Tholicode College, B.Sc Computer Science Tholicode, B.Com Finance Tholicode" 
+      />
       <AdModal isOpen={showAdModal} onClose={() => setShowAdModal(false)} />
       
       <div className="overflow-x-hidden">

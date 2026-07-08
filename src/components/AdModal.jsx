@@ -25,10 +25,28 @@ export default function AdModal({ isOpen, onClose }) {
         >
           &times;
         </button>
-        <h2 className="text-xl font-semibold mb-4">🎉 Admission Going On!</h2>
-        <p className="text-gray-700">
-          Don't try to apply...for God's sake.
+        <h2 className="text-xl font-bold mb-3 text-blue-900 flex items-center gap-2">
+          <span>🎉</span> Admissions Open 2025-26!
+        </h2>
+        <p className="text-gray-700 text-sm leading-relaxed mb-6">
+          Admissions are now open for the four-year undergraduate programmes (FYUGP) at UIT Tholicode. Join a learning environment that blends knowledge with nature.
         </p>
+        <div className="flex flex-col gap-2">
+          <a
+            href="https://admissions.keralauniversity.ac.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full text-center px-4 py-2.5 bg-blue-950 text-white rounded-xl text-sm font-semibold hover:bg-blue-900 transition-all shadow-md"
+          >
+            Apply via Kerala University
+          </a>
+          <button
+            onClick={onClose}
+            className="w-full text-center px-4 py-2 text-gray-500 rounded-xl text-sm font-medium hover:bg-gray-100 transition-all"
+          >
+            Maybe Later
+          </button>
+        </div>
       </div>
     </div>
   );

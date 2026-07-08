@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronRight,Code, Calculator, } from 'lucide-react';
+import { ChevronRight, Code, Calculator, } from 'lucide-react';
 
 const AcademicSection = () => {
   const [activeSection, setActiveSection] = useState(null);
@@ -18,26 +18,26 @@ const AcademicSection = () => {
 
       <div className="max-w-6xl mx-auto px-6 mt-10 relative ">
         <section className="bg-white rounded-2xl shadow-2xl p-12 mb-16 border border-gray-100">
-          
+
           <div className="grid md:grid-cols-2 gap-12">
             <div className="space-y-6 text-gray-700">
               <p className="text-lg leading-relaxed">
-                Since its established in 2017, our college has been offering B.Sc.Computer Science and B.Com. Commerce with Computer Application providing students with a strong academic foundation and practical skills.
+                Since its establishment in 2017, our college has been offering B.Sc. Computer Science and B.Com. Commerce with Computer Application, providing students with a strong academic foundation and practical skills.
               </p>
               <p className="text-lg leading-relaxed">
-                Education Policy (NEP) 2020, we introduced In 2024, in alignment with the National students to specialize in their chosen fields. four-year undergraduate programs, allowing With this upgrade, we now offer
+                In 2024, in alignment with the National Education Policy (NEP) 2020, we introduced four-year undergraduate programs, allowing students to specialize in their chosen fields. With this upgrade, we now offer:
               </p>
             </div>
-            
+
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl sm:p-8 p-5">
               <h3 className="sm:text-xl text-2xl font-semibold text-blue-900 mb-6">Our Programs</h3>
               <ul className="space-y-4">
                 <li className="flex items-center gap-3">
-                  <Code className="sm:w-5 w-20 sm:h-5 h-20 text-blue-600" />
+                  <Code className="sm:w-5 w-6 sm:h-5 h-6 flex-shrink-0 text-blue-600" />
                   <span>B.Sc. Computer Science (Specialization in Machine Learning)</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Calculator className="sm:w-5 w-20 sm:h-5 h-20 text-green-600" />
+                  <Calculator className="sm:w-5 w-6 sm:h-5 h-6 flex-shrink-0 text-green-600" />
                   <span>B.Com. Finance with a Minor in Computer Science</span>
                 </li>
               </ul>
@@ -109,7 +109,7 @@ const AcademicSection = () => {
                         <ul className="list-disc pl-6 text-gray-700 space-y-2">
                           <li>Software Developer - Design and develop applications and software solutions.</li>
                           <li>Web Developer - Build and maintain websites and web applications.</li>
-                          <li>Data Analyst - Interpret and analyze data to assist in decision-making</li>
+                          <li>Data Analyst - Interpret and analyze data to assist in decision-making.</li>
                           <li>Cybersecurity Analyst - Protect systems and networks from cyber threats.</li>
                           <li>Cloud Engineer - Work with cloud-based technologies and infrastructure.</li>
                           <li>AI & Machine Learning Engineer - Develop intelligent systems and automation solutions.</li>

@@ -31,7 +31,7 @@ const FacultyIntro = () => {
                 navigateTo('/faculties');
                 setPage('/faculties');
               }} 
-              className="mt-6 sm:px-6 px-18 py-3 bg-blue-950 text-white rounded-full shadow hover:bg-blue-900 transition duration-300"
+              className="mt-6 px-6 sm:px-8 py-3 bg-blue-950 text-white rounded-full shadow hover:bg-blue-900 transition duration-300"
             >
               Meet Our Team
             </button>

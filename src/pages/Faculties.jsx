@@ -5,6 +5,7 @@ import FacultySection from '../components/FacultySection'
 import Footer from '../components/Footer'
 import ChatBot from '../components/ChatBot'
 import { FaWhatsapp } from 'react-icons/fa'
+import SEO from '../components/SEO'
 
 const Faculties = () => {
   const [isMenuOpen, setMenuOpen] = useState(false);
@@ -15,6 +16,11 @@ const Faculties = () => {
 
   return (
     <div className="relative">
+      <SEO 
+        title="Faculty Members"
+        description="Meet the experienced and dedicated teaching faculty and staff members at UIT Tholicode, Nedumangad Regional Centre." 
+        keywords="UIT Tholicode Faculty, UIT Tholicode Teachers, Assistant Professors Tholicode, College Staff Nedumangad" 
+      />
       <div className="overflow-x-hidden">
         <Header isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} />
         <Navbar isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} setMenuOpen={setMenuOpen} />

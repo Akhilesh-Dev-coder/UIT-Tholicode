@@ -158,31 +158,29 @@ const Header = ({ isMenuOpen, toggleMenu }) => {
         </div>
       </div>
       
-      <div ref={contactRef} className="hidden lg:flex">
-        <div className="flex items-center justify-center w-8 mr-2">
-          <p className='rotate-270 whitespace-nowrap text-lg font-semibold'>CONTACT</p>
-        </div>
-        <div className="flex-col">
-          <div className="flex gap-3">
-            <div className="flex gap-4">
-              <div className="contact-icon border-2 border-red-500 rounded-3xl p-1 cursor-pointer">
-                <Mail className='text-red-500 size-5'/>
-              </div>
-              <p className='text-sm mt-2 underline hover:text-red-500 transition-colors cursor-pointer'>
-                uittholicode@gmail.com
-              </p>
+      <div ref={contactRef} className="hidden lg:flex items-center gap-4 border-l pl-6 border-gray-200">
+        <div className="flex flex-col gap-2">
+          <div className="flex items-center gap-3">
+            <div className="contact-icon border-2 border-red-500 rounded-3xl p-1 cursor-pointer">
+              <Mail className='text-red-500 size-4'/>
             </div>
+            <a 
+              href="mailto:uittholicode@gmail.com" 
+              className='text-sm underline hover:text-red-500 transition-colors'
+            >
+              uittholicode@gmail.com
+            </a>
           </div>
-          <hr className='mt-2'/>
-          <div className="flex gap-3 mt-2">
-            <div className="flex gap-4">
-              <div className="contact-icon border-2 border-red-500 rounded-3xl p-1 cursor-pointer">
-                <Phone className='text-red-500 size-5'/>
-              </div>
-              <p className='text-sm mt-2 hover:text-red-500 transition-colors cursor-pointer'>
-                0472 2878944
-              </p>
+          <div className="flex items-center gap-3">
+            <div className="contact-icon border-2 border-red-500 rounded-3xl p-1 cursor-pointer">
+              <Phone className='text-red-500 size-4'/>
             </div>
+            <a 
+              href="tel:04722878944" 
+              className='text-sm hover:text-red-500 transition-colors'
+            >
+              0472 2878944
+            </a>
           </div>
         </div>
       </div>

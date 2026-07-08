@@ -7,14 +7,19 @@ import { FaWhatsapp } from "react-icons/fa";
 import ChatBot from "../components/ChatBot";
 import Footer from "../components/Footer";
 import CareerContent from "../components/CareerContent";
+import SEO from "../components/SEO";
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Career() {
   const [isMenuOpen, setMenuOpen] = useState(false);
-  
 
   return (
-    <div>
+    <div className="relative">
+      <SEO 
+        title="Careers & Placements"
+        description="Learn about the Career Guidance and Placements Cell at UIT Tholicode. Read about student recruitment drives, resume prep, soft-skills training, and alumni working at companies like IBM." 
+        keywords="UIT Tholicode Placements, Placement Cell Tholicode, College Recruitment, IT Jobs Trivandrum" 
+      />
       <div className="overflow-x-hidden">
         <Header isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} />
         <Navbar isMenuOpen={isMenuOpen} toggleMenu={() => setMenuOpen((prev) => !prev)} setMenuOpen={setMenuOpen} />

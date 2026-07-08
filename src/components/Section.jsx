@@ -43,6 +43,16 @@ const Section = () => {
           ease: "power2.out"
         }, "-=0.5"
       )
+      .fromTo(".image-column",
+        { opacity: 0, scale: 0.95, x: 40 },
+        {
+          opacity: 1,
+          scale: 1,
+          x: 0,
+          duration: 1,
+          ease: "power2.out"
+        }, "-=0.8"
+      )
       .fromTo(buttonRef.current,
         { opacity: 0, scale: 0.5, rotation: -10 },
         {
@@ -51,25 +61,27 @@ const Section = () => {
           rotation: 0,
           duration: 0.8,
           ease: "back.out(1.7)"
-        }, "-=0.3");
+        }, "-=0.4");
 
-      const highlights = paragraphRef.current?.querySelectorAll('span') || [];
-      gsap.fromTo(highlights,
-        { backgroundColor: "transparent", scale: 1 },
-        {
-          backgroundColor: "#dbeafe",
-          scale: 1.02,
-          duration: 0.4,
-          stagger: 0.15,
-          delay: 1.5,
-          yoyo: true,
-          repeat: 1,
-          scrollTrigger: {
-            trigger: containerRef.current,
-            start: "top 50%",
+      const highlights = paragraphRef.current?.querySelectorAll('.highlight') || [];
+      if (highlights.length > 0) {
+        gsap.fromTo(highlights,
+          { backgroundColor: "transparent", scale: 1 },
+          {
+            backgroundColor: "#dbeafe",
+            scale: 1.02,
+            duration: 0.4,
+            stagger: 0.15,
+            delay: 1.5,
+            yoyo: true,
+            repeat: 1,
+            scrollTrigger: {
+              trigger: containerRef.current,
+              start: "top 50%",
+            }
           }
-        }
-      );
+        );
+      }
 
     }, containerRef);
 
@@ -119,37 +131,69 @@ const Section = () => {
 
     return () => ctx.revert();
   }, []);
-  // <span className='font-extrabold text-blue-950'></span>
-  return (
-    <div ref={containerRef}>
-      <div className="flex flex-col justify-center items-center max-w-3xl sm:px-15 px-8 py-10 sm:ml-20">
-        <p ref={titleRef} className='sm:text-[30px] text-xl sm:font-bold font-extrabold font-serif text-[#6E260E]'>
-          A FEW WORDS ABOUT US....
-        </p>
-        <p ref={paragraphRef} className='mt-5 sm:text-lg text-sm sm:text-justify'>
-          Nestled in the serenc villagc of Tholicode (Pulimoodu) in Tholicode Panchayath, our collcge
-          offers a peaccful lcarning cnvironmcnt away from the hustlc and bustle of the city. Locatcd
-          just 13 kilometers from Nedumangad town, the college is surrounded by lush greenery,
-          rolling hills, and the refreshing charm of nature.
-          <br /><br />
-          Established in 2017, the college startcd with two undcrgraduate programsB.Sc. Computer
-          Science and B.Com. Commerce with Computer Applications. Committed to academic
-          excellence, we provide quality cducation with modern facilities while preserving the beauty
-          of our rural surroundings. The calm and pollution-free environment enhances the learning
-          experience, making it an ideal place for students to grow academically and personally.
-          <br /><br />
-          Join us and be a part of a journey that blends knowledge with nature! 
-        </p>
-        <button 
-          ref={buttonRef}
-          onClick={() => navigateTo('/about-us')} 
-          className='hover:bg-blue-900 cursor-pointer sm:text-lg text-sm  flex gap-2 mt-5 border px-25 py-3 rounded-3xl bg-blue-950 text-white items-center'
-        >
-          LEARN MORE<MoveRight size={16} />
-        </button>
-      </div> 
-    </div>
-  )
-}
 
-export default Section
+  return (
+    <div ref={containerRef} className="py-20 px-6 sm:px-12 lg:px-24 bg-gradient-to-b from-white to-slate-50/50 overflow-hidden">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        
+        {/* Left Column - Content */}
+        <div className="space-y-6">
+          <div ref={titleRef} className="space-y-2">
+            <h3 className="text-sm font-bold text-blue-600 uppercase tracking-widest">
+              Who We Are
+            </h3>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 font-serif leading-tight">
+              A Few Words About Us
+            </h2>
+            <div className="w-16 h-1 bg-blue-600 rounded-full"></div>
+          </div>
+          
+          <p ref={paragraphRef} className="text-slate-600 sm:text-lg text-sm leading-relaxed text-justify">
+            Nestled in the serene village of Tholicode (Pulimoodu) in Tholicode Panchayath, our college
+            offers a peaceful learning environment away from the hustle and bustle of the city. Located
+            just 13 kilometers from Nedumangad town, the college is surrounded by lush greenery,
+            rolling hills, and the refreshing charm of nature.
+            <br /><br />
+            Established in 2017, the college started with two undergraduate programs, B.Sc. Computer
+            Science and B.Com. Commerce with Computer Applications. Committed to academic
+            excellence, we provide quality education with modern facilities while preserving the beauty
+            of our rural surroundings. The calm and pollution-free environment enhances the learning
+            experience, making it an ideal place for students to grow academically and personally.
+            <br /><br />
+            <span className="font-semibold text-blue-900 highlight">
+              Join us and be a part of a journey that blends knowledge with nature!
+            </span>
+          </p>
+          
+          <div className="pt-2">
+            <button 
+              ref={buttonRef}
+              onClick={() => navigateTo('/about-us')} 
+              className="hover:bg-blue-900 cursor-pointer text-sm font-semibold flex gap-3 px-8 py-3.5 rounded-full bg-blue-950 text-white items-center shadow-lg shadow-blue-950/20 transition-all duration-300"
+            >
+              LEARN MORE <MoveRight size={16} />
+            </button>
+          </div>
+        </div>
+
+        {/* Right Column - Image Card */}
+        <div className="image-column relative group w-full max-w-lg mx-auto lg:max-w-none">
+          {/* Decorative Glow */}
+          <div className="absolute inset-0 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-3xl opacity-10 blur-2xl group-hover:opacity-20 transition duration-500"></div>
+          
+          <div className="relative overflow-hidden rounded-3xl border-4 border-white shadow-2xl transition duration-500 group-hover:scale-[1.01]">
+            <img 
+              src="/images/campusPic.avif" 
+              alt="UIT Tholicode Campus" 
+              className="w-full h-[250px] sm:h-[350px] lg:h-[400px] object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/25 to-transparent"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  );
+};
+
+export default Section;

@@ -5,10 +5,10 @@ const CarouselImg = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const images = [
-    "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
-    "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
-    "https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=2086&q=80",
-    "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+    "/collegeimg/Front.jfif",
+    "/images/campusPic.avif",
+    "/collegeimg/college2.jpeg",
+    "/images/students.avif"
   ];
 
   const goToPrevious = () => {
@@ -28,8 +28,8 @@ const CarouselImg = () => {
   }, [currentIndex]);
 
   return (
-    <div className="relative w-screen mx-auto">
-      <div className="relative sm:h-100 overflow-hidden">
+    <div className="relative w-full mx-auto">
+      <div className="relative h-[260px] sm:h-[360px] md:h-[420px] lg:h-[480px] overflow-hidden">
         <img
           src={images[currentIndex]}
           alt={`Slide ${currentIndex + 1}`}
@@ -38,7 +38,7 @@ const CarouselImg = () => {
 
         <div
           className={`absolute inset-0 bg-black transition-opacity duration-500 ease-in-out ${
-            isFirstImage ? 'opacity-50' : 'opacity-0'
+            isFirstImage ? 'opacity-55' : 'opacity-0'
           }`}
         />
 
@@ -47,13 +47,13 @@ const CarouselImg = () => {
             isFirstImage ? 'opacity-100' : 'opacity-0'
           }`}
         >
-          <div className="text-center text-white px-8">
-            <p className="sm:text-3xl text-lg font-semibold mb-10">Welcome to</p>
-            <p className="sm:text-5xl text-2xl font-bold bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(59,130,246,0.2)]">
+          <div className="text-center text-white px-6 max-w-4xl">
+            <p className="sm:text-2xl text-xs font-semibold mb-3 sm:mb-6 uppercase tracking-wider">Welcome to</p>
+            <p className="sm:text-4xl text-lg md:text-5xl font-black bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(59,130,246,0.2)]">
               UNIVERSITY INSTITUTE OF TECHNOLOGY
             </p>
-            <p className="sm:text-5xl text-xl font-bold mt-3">THOLICODE, NEDUMANGAD</p>
-            <p className="sm:text-2xl text-sm mt-10">
+            <p className="sm:text-3xl text-sm md:text-4xl font-extrabold mt-1 sm:mt-3">THOLICODE, NEDUMANGAD</p>
+            <p className="sm:text-lg text-[10px] mt-4 sm:mt-6 text-slate-200">
               Join us and be part of a journey that blends knowledge with nature!
             </p>
           </div>

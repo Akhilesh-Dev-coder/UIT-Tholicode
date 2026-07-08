@@ -54,7 +54,7 @@ const Infrasection = () => {
                     <p className="text-gray-600">Monday to Friday: 10:00 AM – 3:30 PM</p>
                   </div>
                 </div>
-                <img src="/collegeimg/prison.jpeg" alt="Library" className="rounded-2xl w-full md:w-1/2 h-64 object-cover mt-6 md:mt-0" />
+                <img src="/collegeimg/library.jpeg" alt="Library" className="rounded-2xl w-full md:w-1/2 h-64 object-cover mt-6 md:mt-0" />
               </div>
             </div>
           </div>
